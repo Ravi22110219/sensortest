@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-05T04-36-54-472Z",
+  "fetchedAt": "2026-12-05T04:36:54.472Z",
+  "label": "12/5/2026, 4:36:54 AM",
+  "sources": [
+    {
+      "id": "ritel",
+      "name": "Ritel",
+      "url": "http://121.242.232.165/live/ritel",
+      "ok": false,
+      "status": null,
+      "durationMs": 10518,
+      "fetchedAt": "2026-12-05T04:37:04.991Z",
+      "numeric": {},
+      "data": null,
+      "error": "fetch failed"
+    },
+    {
+      "id": "witel",
+      "name": "Witel",
+      "url": "http://121.242.232.165/live/witel",
+      "ok": false,
+      "status": null,
+      "durationMs": 10497,
+      "fetchedAt": "2026-12-05T04:37:04.992Z",
+      "numeric": {},
+      "data": null,
+      "error": "fetch failed"
+    }
+  ]
+}
