@@ -1,16 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T19:15:50.514Z",
-  "latest": "snapshots/2026-12-26T19-15-50-514Z.json",
+  "updatedAt": "2026-12-26T22:55:22.680Z",
+  "latest": "snapshots/2026-12-26T22-55-22-680Z.json",
   "count": 1000,
   "readingCount": 10000,
   "snapshots": [
-    {
-      "id": "2026-08-15T03-11-24-400Z",
-      "fetchedAt": "2026-08-15T03:11:24.400Z",
-      "sourceCount": 2,
-      "okCount": 2
-    },
     {
       "id": "2026-08-15T03-54-21-068Z",
       "fetchedAt": "2026-08-15T03:54:21.068Z",
@@ -6002,6 +5996,12 @@
     {
       "id": "2026-12-26T19-15-50-514Z",
       "fetchedAt": "2026-12-26T19:15:50.514Z",
+      "sourceCount": 2,
+      "okCount": 2
+    },
+    {
+      "id": "2026-12-26T22-55-22-680Z",
+      "fetchedAt": "2026-12-26T22:55:22.680Z",
       "sourceCount": 2,
       "okCount": 2
     }
